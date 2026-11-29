@@ -33,7 +33,7 @@ Open `skills/trip-guide/rules.md` and change the defaults (for example the self-
 ## Limits
 
 - It plans and drafts only. It never books, pays or messages anyone.
-- Booking.com, Trip.com and Google Maps may block automated reading. The skill then marks that source "not checked".
+- Reddit, Booking.com, Trip.com and Google Maps may block automated reading (in testing, Reddit and Trip.com attraction pages were blocked; Google Maps loaded only some places). The skill then marks that source "not checked" and never guesses a rating.
 - Prices and opening hours change. Confirm before you book.
 
 ## Licence
