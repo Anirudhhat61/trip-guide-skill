@@ -42,7 +42,8 @@ Bookings already made are fixed. Plan around them. Do not suggest changing them 
 
 Before building days, check what real people say. Use web search and the browser pane. For each hotel, major sight, restaurant, tour operator and the car hire company:
 
-- **Reddit:** search the destination subreddits and `site:reddit.com` for threads from the last 12 months. Look for what people regret, what they say is overrated, real drive times, scams and best time of day. One post is an anecdote. Treat three or more independent posts as a pattern. Cite the thread.
+- **Reddit (optional):** Reddit blocks most anonymous reading, so this needs a Reddit search tool (for example an Apify Reddit MCP server, about US$0.02 a search, paid by the user). If no Reddit tool is connected, ask once at the start of the trip: "Reddit reviews need a Reddit tool such as Apify (about US$0.02 a search). Set it up, or skip Reddit for this trip?" If the user skips, write "Reddit: skipped" in the trip file, do not ask again for this trip, and plan from the other sources. Never ask for, store or print the user's token.
+  When a Reddit tool is available: search the destination subreddits and `site:reddit.com` for threads from the last 12 months. Look for what people regret, what they say is overrated, real drive times, scams and best time of day. One post is an anecdote. Treat three or more independent posts as a pattern. Cite the thread.
 - **Google Maps reviews:** rating, number of reviews, and the recent 1 to 3 star reviews for repeated complaints. Also the "popular times" and the real opening hours.
 - **Booking.com reviews:** score, number of reviews, recent date, and the lowest reviews for noise, cleanliness, location, hidden fees, breakfast. Check the actual room type and what the price includes.
 - **Trip.com reviews:** the same hotel or sight as a second opinion. Flag any big gap between sites.
