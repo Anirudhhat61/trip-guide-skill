@@ -1,8 +1,30 @@
 # trip-guide
 
-A Claude Code skill that plans trips like a local guide instead of a list-builder.
+**Tell it your dates, places and budget. It plans the trip like a local guide, and pushes back when you add something that will not work.**
+
+![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-8A63D2.svg)
+![Agent Skills: SKILL.md](https://img.shields.io/badge/Agent%20Skills-SKILL.md-0A7B83.svg)
+![Never books or pays](https://img.shields.io/badge/books%20or%20pays-never-informational.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 You give it dates, places you want, budget and who is travelling. It builds the whole trip, then audits it before showing you: drive times, meals, daylight, queues, check-in and check-out, booking cut-offs, energy across days and insurance. When you ask to add something, it tells you what that displaces and what it costs before it changes the plan.
+
+## See it work
+
+**Real example:** [a 10-day Bali and Nusa Penida plan, audited](examples/bali-10-days.md). The input was built by a chat that added every stop the traveller named. The skill found 17 problems, including four heavy driving days in a row and a 1h20 evening drive that often takes 2 hours or more. It fixed them for about the same money.
+
+**Asking to add something:**
+
+> **You:** Add Tanah Lot sunset on day 2.
+>
+> **trip-guide:** Fits only by breaking two of your rules. Tanah Lot is about 1h20 each way from your villa, so day 2 becomes a heavy driving day (the third in a row) and you get back about 21:00, after your 21:00 finish and 20:00 dinner limits. It also repeats the sea-temple sunset you already have at Uluwatu on day 3, which comes with the Kecak show.
+> Displaces: the Ubud market and the night market.
+> Cost: about 3 h of driving and A$14 in tickets for two.
+> Recommendation: skip it. If you want it anyway, I can make day 4 a rest day to pay for it. Say "add it anyway" and I will mark day 2 "over limit".
+
+**Every plan ends with a status block:**
+
+> **Decided:** driver instead of rental car. **Changed this time:** day 6 moved after a light day. **Still open:** boat timetable, driver quote. **Confidence:** 75%; to reach 100%: live maps times for days 3, 5 and 6.
 
 ## What makes it different
 
@@ -22,7 +44,7 @@ cp -R skills/trip-guide ~/.claude/skills/
 
 Or per project: `<project>/.claude/skills/trip-guide/`.
 
-Then ask Claude Code: "plan a trip to Bali, 22 to 31 January, budget A$4,500, two adults".
+Then ask Claude Code: "plan a 7-day trip to Japan in April, budget A$5,000, two adults".
 
 Works best with a web search tool and a browser. A Google Maps MCP server gives real drive times.
 
