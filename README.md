@@ -13,7 +13,7 @@ You give it dates, places you want, budget and who is travelling. It builds the 
 
 **Real example:** [a 10-day Bali and Nusa Penida plan, audited](examples/bali-10-days.md). The input was built by a chat that added every stop the traveller named. The skill found 17 problems, including four heavy driving days in a row and a 1h20 evening drive that often takes 2 hours or more. It fixed them for about the same money.
 
-**Asking to add something:**
+**Asking to add something** (illustrative reply, built from the Bali run):
 
 > **You:** Add Tanah Lot sunset on day 2.
 >
